@@ -96,7 +96,7 @@ Cuanto más te mueves hacia la izquierda, más bajo se vuelve el código ("pon e
 
 Primero crearemos la capa de dominio. Como se dijo, nuestra aplicación y sus casos de uso funcionarán completamente, pero no será una tienda completa. Por lo tanto, el código que define nuestro dominio será lo suficientemente breve como para justificar ponerlo en un solo archivo:
 
-````
+```
 $ GOPATH / src / domain / domain.go
 
 package domain
